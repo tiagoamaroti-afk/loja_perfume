@@ -10,7 +10,7 @@
 </head>
 <body>
     <header class="container">
-        <h1><img src="../img/Gemini_Generated_Image_wcslswcslswcslsw.png" width="300" height="200" alt="Logo Amaro Fragrâncias"></h1>
+        <h1><img src="../img/rodape.png" width="300" height="100" alt="Logo Amaro Fragrâncias"></h1>
         <p class = "sacola">Nenhum item na sacola de compras</p>
         
         <nav class="menu-opcoes">
@@ -53,12 +53,12 @@
         </section>
         <section class="banner-destaque">
             <figure>
-                <img src="../img/Devaneio.png" width="300" height="300" alt="Apresentação: Amaro Fragrâncias">
+                <img src="../img/imagem_amaro.png" width="300" height="100" alt="Apresentação: Amaro Fragrâncias">
             </figure>
             <a href="#" class="pause"></a>
         </section>
     </div>
-    <div class="container paineis"></div>
+    <div class="container paineis">
         <section class="painel novidades">
             <h2>Destaques</h2>
             <ol>
@@ -98,7 +98,7 @@
                     <a href="itens.html">
                         <figure>
                             <img src="../img/carlo.png" width="150" height="200" alt="miniatura1">
-                            <figcaption>Perfume Wafi por R$129,90</figcaption>
+                            <figcaption>Perfume Monte Carlo por R$129,90</figcaption>
                         </figure>
                     </a>
                 </li>
@@ -115,6 +115,71 @@
         </section>
         <section class="painel mais-vendidos">
             
+        <h2>Mais vendidos</h2>
+        <ol>
+            <li>
+                    <a href="itens.html">
+                        <figure>
+                            <img src="../img/wafi.png" width="150" height="200" alt="miniatura1">
+                            <figcaption>Perfume Wafi por R$129,90</figcaption>
+                        </figure>
+                    </a>
+                </li>
+            <li>
+                    <a href="itens.html">
+                        <figure>
+                            <img src="../img/Lage.png" width="150" height="200" alt="miniatura1">
+                            <figcaption>Perfume Lage por R$129,90</figcaption>
+                        </figure>
+                    </a>
+                </li>
+            <li>
+                    <a href="itens.html">
+                        <figure>
+                            <img src="../img/Liberdade3.png" width="150" height="200" alt="miniatura1">
+                            <figcaption>Perfume Liberdade por R$129,90</figcaption>
+                        </figure>
+                    </a>
+                </li>
+            <li>
+                    <a href="itens.html">
+                        <figure>
+                            <img src="../img/copacabana.png" width="150" height="200" alt="miniatura1">
+                            <figcaption>Perfume Copacabana por R$129,90</figcaption>
+                        </figure>
+                    </a>
+                </li>
+            <li>
+                    <a href="itens.html">
+                        <figure>
+                            <img src="../img/Devaneio.png" width="150" height="200" alt="miniatura1">
+                            <figcaption>Perfume Devaneio por R$129,90</figcaption>
+                        </figure>
+                    </a>
+                </li>
+            <li>
+                    <a href="itens.html">
+                        <figure>
+                            <img src="../img/carlo.png" width="150" height="200" alt="miniatura1">
+                            <figcaption>Perfume Monte Carlo por R$129,90</figcaption>
+                        </figure>
+                    </a>
+                </li>
+        </ol>
+        <button type="button">Mostrar mais</button>
         </section>
+    </div>
+    <footer>
+        <div class="container">
+            <img src="../img/rodape.png" width="300" height="100" alt="Logo da Amaro Fragrâncias">
+            <ul class="social">
+                <li><a href="http://facebook.com/amaro_fragrancias" target="_blank">Facebook</a></li>
+                <li><a href="http://instagram.com/amaro_fragrancias" target="_blank">Instagram</a></li>
+            </ul>
+        </div>
+    </footer>
+    <script type="text/javascript" src="js/jquery.js"></script>
+    <script type="text/javascript" src="js/home.js"></script>
+    <script type="text/javascript" src="js/banner.js"></script>
 </body>
 </html>
