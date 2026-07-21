@@ -10,7 +10,7 @@
 </head>
 <body>
     <header class="container">
-        <h1><img src="../img/rodape.png" width="300" height="100" alt="Logo Amaro Fragrâncias"></h1>
+        <h1><img src="../img/rodape.png" width="350" height="100" alt="Logo Amaro Fragrâncias"></h1>
         <p class = "sacola">Nenhum item na sacola de compras</p>
         
         <nav class="menu-opcoes">
@@ -178,8 +178,8 @@
             </ul>
         </div>
     </footer>
-    <script type="text/javascript" src="js/jquery.js"></script>
-    <script type="text/javascript" src="js/home.js"></script>
-    <script type="text/javascript" src="js/banner.js"></script>
+    <script type="text/javascript" src="../js/jquery.js"></script>
+    <script type="text/javascript" src="../js/home.js"></script>
+    <script type="text/javascript" src="../js/banner.js"></script>
 </body>
 </html>

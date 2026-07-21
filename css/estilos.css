@@ -31,6 +31,11 @@ body{
     margin: 0 auto;
     width: 940px;
 }
+
+.container h1 img{
+    width: 25;
+    border-radius: 4px;
+}
 header{
     position: relative;
 }
@@ -117,12 +122,12 @@ header{
 
 .novidades {
     float: left;
-    background: linear-gradient(#F5DCDC, #BEBEF4);
+    background: linear-gradient(#c77e7e, #ebb10d);
 }
 
 .mais-vendidos{
     float: right;
-    background: linear-gradient(#DCDCF5, #F4BEBE);
+    background: linear-gradient(#18181c, #d0f4be);
 }
 
 .painel h2{
@@ -135,7 +140,7 @@ header{
 }
 
 .painel a{
-    color: #333;
+    color: #0e0d0d;
     font-size: 14px;
     text-align: center;
     text-decoration: none;
