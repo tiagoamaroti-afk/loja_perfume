@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Amaro Fragrâncias</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=PT+Sans|Bad+Script">
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/estilos.css">
 </head>
 <body>
     <header class="container">
@@ -53,7 +53,7 @@
         </section>
         <section class="banner-destaque">
             <figure>
-                <img src="../img/imagem_amaro.png" width="300" height="100" alt="Apresentação: Amaro Fragrâncias">
+                <img src="../img/imagem_amaro.png" width="700" height="250" alt="Apresentação: Amaro Fragrâncias">
             </figure>
             <a href="#" class="pause"></a>
         </section>
